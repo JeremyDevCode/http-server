@@ -14,5 +14,11 @@ def main():
         -----------------------
     """)
 
+    request_lines = request.splitlines()
+    first_line = request_lines[0]
+
+    method, path, version = first_line.split(" ")
+
+
 if __name__ == "__main__":
     main()
